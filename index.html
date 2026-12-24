@@ -16,10 +16,10 @@ a{color:var(--brand)}
 .skip{position:absolute;inset-inline-start:-999rem}.skip:focus{inset-inline-start:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
 header{background:var(--soft);border-bottom:1px solid var(--line);padding-block:.75rem}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.75rem}
-.sw{display:flex;direction:ltr;background:#fff;border:1px solid var(--edge);border-radius:.75rem;padding:.2rem;gap:.2rem}
+.sw{display:flex;background:#fff;border:1px solid var(--edge);border-radius:.75rem;padding:.2rem;gap:.2rem}
 .sw button,.lang{min-height:2.75rem;border:0;border-radius:.55rem;background:none;padding:0 .9rem;font-size:.9375rem;font-weight:600;color:var(--mut)}
 .sw button[aria-pressed=true]{background:var(--brand);color:#fff}
-.lang{border:1px solid var(--edge);background:#fff;color:var(--brand)}
+.lang{margin-inline-start:auto;border:1px solid var(--edge);background:#fff;color:var(--brand)}
 .mast{display:flex;gap:1rem;align-items:center}
 .mast img{width:6rem;height:6rem;flex:none}
 h1{font-size:1.875rem;line-height:1.35;color:var(--brand)}
@@ -34,9 +34,9 @@ input::placeholder{color:var(--mut)}
 fieldset{border:0;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
 label{display:block;margin-top:.75rem}select{width:100%;min-height:3rem;border:1px solid var(--edge);border-radius:.75rem;padding:0 .75rem;background:#fff;font:inherit;color:inherit}
 legend,label{font-weight:600;font-size:.9375rem;margin-bottom:.35rem}
-fieldset button{flex:1;min-height:2.75rem;border:1px solid var(--edge);background:#fff;border-radius:2rem;padding:0 .5rem;font-size:.9375rem}
-fieldset button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
-fieldset button b{font-weight:400;margin-inline-start:.4rem;font-variant-numeric:tabular-nums}
+fieldset button{flex:1;min-height:2.75rem;border:1px solid var(--edge);background:#fff;border-radius:.75rem;padding:.4rem .25rem;font-size:1rem;font-weight:600;line-height:1.5}
+fieldset button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+fieldset button b{display:block;font-weight:400;font-size:.875rem;font-variant-numeric:tabular-nums}
 .status{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:2.75rem;margin-top:1rem;color:var(--mut);font-size:.9375rem}
 .link{min-height:2.75rem;border:0;background:none;color:var(--brand);font-weight:600;text-decoration:underline}
 h2{font-size:1.25rem;line-height:1.5;margin-top:1.75rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
@@ -69,25 +69,25 @@ footer{margin-top:3rem;border-top:1px solid var(--line);background:var(--soft);p
 </div></header>
 <div class="find" role="search"><div class="w"><input id="q" type="search"></div></div>
 <main class="w">
-<fieldset><legend data-t="when"></legend><div id="fw" style="display:contents"></div></fieldset>
 <label for="ft" data-t="kind"></label><select id="ft"></select>
+<fieldset><legend data-t="when"></legend><div id="fw" style="display:contents"></div></fieldset>
 <div class="status"><p id="count" role="status"></p><button type="button" class="link" id="clear" data-t="clear"></button></div>
 <div id="results"></div><button type="button" class="more" id="more" data-t="more"></button>
 <details><summary data-t="arch"></summary><ul id="arch"></ul></details>
 </main>
 <footer><div class="w"><p data-t="foot"></p><p style="margin-top:.5rem"><span data-t="report"></span> <a href="mailto:sauditalenthubs@gmail.com"><bdi dir="ltr">sauditalenthubs@gmail.com</bdi></a></p></div></footer>
-<script src="data.js"></script><script src="logos.js"></script><script src="en.js"></script><script src="config.js"></script><script>
+<script src="data.js"></script><script src="logos.js"></script><script src="config.js"></script><script src="en.js"></script><script>
 
 const HUB={e:{name:'Saudi Early Career Hub',logo:'early-logo.png',tg:'https://t.me/+HDOIpjFcVp9lODJk',li:'https://www.linkedin.com/groups/40607263',
  ar:'للطلاب وحديثي التخرج: تدريب تعاوني، برامج خريجين، منح ومسابقات.',en:'For students and fresh graduates: co-op training, graduate programs, scholarships and competitions.'},
 g:{name:'Saudi Growth Hub',logo:'growth-logo.png',tg:'https://t.me/Saudi_Growth_Hub',li:'https://www.linkedin.com/groups/40611597',
  ar:'لكل المستويات المهنية: منح، برامج قيادية، زمالات، مؤتمرات وهاكاثونات.',en:'For all career levels: scholarships, leadership programs, fellowships, conferences and hackathons.'}};
-const L={ar:{dir:'rtl',btn:'English',title:'رادار الفرص',skip:'انتقل إلى الفرص',tg:'تابعنا في تيليجرام',li:'مجموعة لنكدإن',q:'ابحث باسم الفرصة أو الجهة',when:'تنتهي خلال',kind:'نوع الفرصة',clear:'مسح البحث والتصفية',more:'عرض المزيد',arch:'فرص أغلقت مؤخرًا',none:'ما فيه نتائج. امسح التصفية أو جرّب كلمة ثانية.',all:'الكل',count:n=>`عدد الفرص: ${n}`,
+const L={ar:{dir:'rtl',btn:'English',title:'رادار الفرص',skip:'انتقل إلى الفرص',tg:'تابعنا في تيليجرام',li:'مجموعة لنكدإن',q:'ابحث باسم الفرصة أو الجهة',when:'تنتهي خلال',kind:'نوع الفرصة',clear:'مسح البحث والتصفية',more:'عرض المزيد',arch:'فرص أغلقت مؤخرًا',none:'ما فيه نتائج. امسح التصفية أو جرّب كلمة ثانية.',all:'الكل',count:n=>`عدد الفرص: ${n}`,num:n=>n==1?'فرصة واحدة':n==2?'فرصتان':n%100>=3&&n%100<=10?`${n} فرص`:`${n} فرصة`,
  windows:{'':'الكل',7:'7 أيام',30:'30 يومًا'},groups:['تنتهي خلال 7 أيام','تنتهي خلال 30 يومًا','مواعيد لاحقة','بدون موعد محدد'],
  types:{w:'تدريب وتوظيف',s:'منح ودراسة',f:'زمالات وقيادة',c:'مسابقات وجوائز'},months:'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' '),
  foot:'مبادرة تطوعية لنشر الفرص. راجع الموعد والشروط في الرابط الرسمي قبل التقديم. «موعد غير رسمي» يعني أن التاريخ من مصدر غير رسمي.',report:'لاحظت خطأ أو عندك فرصة؟ راسلنا على',
  closed:'أغلقت',nodate:'التقديم مفتوح',last:'آخر يوم اليوم',openw:'مفتوح',unofficial:'موعد غير رسمي',left:n=>n==1?'باقي يوم':n==2?'باقي يومين':n<=10?`باقي ${n} أيام`:`باقي ${n} يومًا`},
-en:{dir:'ltr',btn:'العربية',title:'Opportunity Radar',skip:'Skip to opportunities',tg:'Follow on Telegram',li:'LinkedIn group',q:'Search by opportunity or organizer',when:'Closing within',kind:'Type',clear:'Clear search and filters',more:'Show more',arch:'Recently closed',none:'No results. Clear the filters or try another word.',all:'All',count:n=>`Opportunities: ${n}`,
+en:{dir:'ltr',btn:'العربية',title:'Opportunity Radar',skip:'Skip to opportunities',tg:'Follow on Telegram',li:'LinkedIn group',q:'Search by opportunity or organizer',when:'Closing within',kind:'Type',clear:'Clear search and filters',more:'Show more',arch:'Recently closed',none:'No results. Clear the filters or try another word.',all:'All',count:n=>`Opportunities: ${n}`,num:n=>`${n} open`,
  windows:{'':'All',7:'7 days',30:'30 days'},groups:['Closing within 7 days','Closing within 30 days','Later deadlines','No set deadline'],
  types:{w:'Training & jobs',s:'Scholarships & study',f:'Fellowships & leadership',c:'Competitions & awards'},months:'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),
  report:'Spotted a mistake or have an opportunity to share? Email us at',
@@ -101,10 +101,11 @@ DATA.forEach(x=>x.left=x.d?Math.round((Date.parse(x.d)-today)/864e5):9999);
 const tr=v=>lang=='en'&&EN[v]||v;
 const mine=()=>DATA.filter(x=>x.h==hub||x.h=='b');
 const group=x=>x.left<=7?0:x.left<=30?1:x.d?2:3;
+const dirOf=v=>/[\u0600-\u06FF]/.test(v)?'rtl':'ltr';
 const row=x=>{const T=L[lang],D=x.d?new Date(x.d):null;
 const rem=x.left<0?T.closed:!x.d?T.nodate:x.left==0?T.last:T.left(x.left);
-return `<li class="${x.left>=0&&x.left<=7?'u':''}"><a href="${x.u}" target="_blank" rel="noopener"><div class="date">${D?`<b>${D.getUTCDate()}</b><span>${T.months[D.getUTCMonth()]}</span>`:`<span>${T.openw}</span>`}</div><div><h3><bdi>${tr(x.n)}</bdi></h3><p><bdi>${tr(x.o)}</bdi></p><div class="meta"><strong>${rem}</strong><span>${T.types[x.t]}</span>${x.f?`<span>${T.unofficial}</span>`:''}</div></div>${LOGOS.org[x.o]?`<img class="org" src="${LOGOS.img[LOGOS.org[x.o]]}" alt="" width="40" height="40" loading="lazy">`:''}</a></li>`};
-const chips=(list,cur)=>list.map(([k,v,n])=>`<button type="button" data-k="${k}" aria-pressed="${String(k)==cur}">${v}<b>${n}</b></button>`).join('');
+return `<li class="${x.left>=0&&x.left<=7?'u':''}"><a href="${x.u}" target="_blank" rel="noopener"><div class="date">${D?`<b>${D.getUTCDate()}</b><span>${T.months[D.getUTCMonth()]}</span>`:`<span>${T.openw}</span>`}</div><div><h3><bdi dir="${dirOf(tr(x.n))}">${tr(x.n)}</bdi></h3><p><bdi dir="${dirOf(tr(x.o))}">${tr(x.o)}</bdi></p><div class="meta"><strong>${rem}</strong><span>${T.types[x.t]}</span>${x.f?`<span>${T.unofficial}</span>`:''}</div></div>${LOGOS.org[x.o]?`<img class="org" src="${LOGOS.img[LOGOS.org[x.o]]}" alt="" width="40" height="40" loading="lazy">`:''}</a></li>`};
+const chips=(list,cur)=>list.map(([k,v,n])=>`<button type="button" data-k="${k}" aria-pressed="${String(k)==cur}">${v}<b>${L[lang].num(n)}</b></button>`).join('');
 function draw(){const T=L[lang],q=$('q').value.trim().toLowerCase();
 const found=mine().filter(x=>x.left>=0&&[x.n,x.o,EN[x.n],EN[x.o]].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.left-b.left);
 const inWin=(x,w)=>!w||x.left<=+w,inType=(x,t)=>!t||x.t==t;
