@@ -55,6 +55,8 @@ li p{color:var(--mut);font-size:.9375rem;line-height:1.6;text-align:start}
 .meta strong{font-weight:600;color:var(--accent)}.u .meta strong{color:var(--urgent)}
 .more{display:block;width:100%;min-height:3rem;margin-top:1.25rem;border:1px solid var(--brand);border-radius:.75rem;background:#fff;color:var(--brand);font-weight:600}
 [hidden]{display:none!important}
+#count{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.status{justify-content:flex-end;margin-top:.25rem;min-height:0}
 details{margin-top:2rem}summary{cursor:pointer;min-height:2.75rem;font-weight:600}
 footer{margin-top:3rem;border-top:1px solid var(--line);background:var(--soft);padding-block:1.5rem;font-size:.9375rem;color:var(--mut)}
 @media(max-width:26rem){.sw img{display:none}.sw button{padding:0 .6rem;font-size:.875rem}.mast img{width:5rem;height:5rem}h1{font-size:1.5rem}}
@@ -110,7 +112,7 @@ function draw(){const T=L[lang],q=$('q').value.trim().toLowerCase();
 const found=mine().filter(x=>x.left>=0&&[x.n,x.o,EN[x.n],EN[x.o]].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.left-b.left);
 const inWin=(x,w)=>!w||x.left<=+w,inType=(x,t)=>!t||x.t==t;
 $('fw').innerHTML=chips(Object.entries(T.windows).sort((a,b)=>(+a[0])-(+b[0])).map(([k,v])=>[k,v,found.filter(x=>inType(x,type)&&inWin(x,k)).length]),win);
-$('ft').innerHTML=[['',T.all],...Object.entries(T.types)].map(([k,v])=>`<option value="${k}">${v} (${found.filter(x=>inWin(x,win)&&inType(x,k)).length})</option>`).join('');$('ft').value=type;
+$('ft').innerHTML=[['',T.all],...Object.entries(T.types)].map(([k,v])=>`<option value="${k}">${v}${k?` (${found.filter(x=>inWin(x,win)&&inType(x,k)).length})`:''}</option>`).join('');$('ft').value=type;
 const r=found.filter(x=>inWin(x,win)&&inType(x,type));
 let out='',g=-1;r.slice(0,lim).forEach(x=>{const n=group(x);if(n!=g){out+=(g>=0?'</ul>':'')+`<h2 class="${n?'':'u'}">${T.groups[n]}</h2><ul>`;g=n}out+=row(x)});
 $('results').innerHTML=out?out+'</ul>':`<p>${T.none}</p>`;
