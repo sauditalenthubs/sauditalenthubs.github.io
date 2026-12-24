@@ -1,0 +1,140 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>رادار الفرص | Saudi Hubs</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/700.css">
+<style>
+:root{color-scheme:light;--ink:#14281f;--mut:#4a6055;--brand:#0b5d3b;--accent:#0f6b5a;--urgent:#a9341f;--bg:#fff;--soft:#f3f8f5;--line:#d5e2da;--edge:#6f877b}
+:root[data-hub=g]{--accent:#7a5a16}
+*{box-sizing:border-box;margin:0;letter-spacing:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:1.0625rem;line-height:1.7}
+:root[lang=en] body{font-size:1rem;line-height:1.55}
+.w{max-width:47rem;margin:auto;padding-inline:1.25rem}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.skip{position:absolute;inset-inline-start:-999rem}.skip:focus{inset-inline-start:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{background:var(--soft);border-bottom:1px solid var(--line);padding-block:.75rem}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.75rem}
+.sw{display:flex;direction:ltr;background:#fff;border:1px solid var(--edge);border-radius:.75rem;padding:.2rem;gap:.2rem}
+.sw button,.lang{min-height:2.75rem;border:0;border-radius:.55rem;background:none;padding:0 .9rem;font-size:.9375rem;font-weight:600;color:var(--mut)}
+.sw button[aria-pressed=true]{background:var(--brand);color:#fff}
+.lang{border:1px solid var(--edge);background:#fff;color:var(--brand)}
+.mast{display:flex;gap:1rem;align-items:center}
+.mast img{width:6rem;height:6rem;flex:none}
+h1{font-size:1.875rem;line-height:1.35;color:var(--brand)}
+.hubname{font-weight:600;color:var(--accent);text-align:start}
+.desc{margin-top:.5rem;color:var(--mut);max-width:36rem;text-wrap:pretty}
+.follow{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:.25rem}
+.sw button{display:inline-flex;align-items:center;gap:.4rem}.sw img{background:#fff;border-radius:50%}
+.follow a{gap:.5rem;display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600;text-underline-offset:.25em}
+.find{position:sticky;top:0;z-index:2;background:#fff;padding-block:.75rem;border-bottom:1px solid var(--line)}
+input{width:100%;min-height:3rem;border:1px solid var(--edge);border-radius:.75rem;padding:0 1rem;background:#fff}
+input::placeholder{color:var(--mut)}
+fieldset{border:0;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
+label{display:block;margin-top:.75rem}select{width:100%;min-height:3rem;border:1px solid var(--edge);border-radius:.75rem;padding:0 .75rem;background:#fff;font:inherit;color:inherit}
+legend,label{font-weight:600;font-size:.9375rem;margin-bottom:.35rem}
+fieldset button{flex:1;min-height:2.75rem;border:1px solid var(--edge);background:#fff;border-radius:2rem;padding:0 .5rem;font-size:.9375rem}
+fieldset button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+fieldset button b{font-weight:400;margin-inline-start:.4rem;font-variant-numeric:tabular-nums}
+.status{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:2.75rem;margin-top:1rem;color:var(--mut);font-size:.9375rem}
+.link{min-height:2.75rem;border:0;background:none;color:var(--brand);font-weight:600;text-decoration:underline}
+h2{font-size:1.25rem;line-height:1.5;margin-top:1.75rem;padding-bottom:.35rem;border-bottom:2px solid var(--ink)}
+h2.u{color:var(--urgent);border-color:var(--urgent)}
+ul{list-style:none;padding:0}
+li a{display:grid;grid-template-columns:3.75rem minmax(0,1fr) 2.5rem;gap:1rem;padding:1rem .5rem;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+li a:hover{background:var(--soft)}li a:hover h3{text-decoration:underline;text-underline-offset:.2em}
+.org{width:2.5rem;height:2.5rem;object-fit:contain;border-radius:.4rem;border:1px solid var(--line);background:#fff}
+.date{text-align:center;line-height:1.3;align-self:start;padding-top:.15rem}
+.date b{display:block;font-size:1.625rem;color:var(--brand);font-variant-numeric:tabular-nums}
+.date span{font-size:.875rem;color:var(--mut)}
+.u .date b{color:var(--urgent)}
+h3{font-size:1.0625rem;line-height:1.55;font-weight:600;overflow-wrap:anywhere;text-align:start}
+li p{color:var(--mut);font-size:.9375rem;line-height:1.6;text-align:start}
+.meta{display:flex;flex-wrap:wrap;column-gap:1rem;font-size:.875rem;line-height:1.7;margin-top:.25rem}
+.meta strong{font-weight:600;color:var(--accent)}.u .meta strong{color:var(--urgent)}
+.more{display:block;width:100%;min-height:3rem;margin-top:1.25rem;border:1px solid var(--brand);border-radius:.75rem;background:#fff;color:var(--brand);font-weight:600}
+[hidden]{display:none!important}
+details{margin-top:2rem}summary{cursor:pointer;min-height:2.75rem;font-weight:600}
+footer{margin-top:3rem;border-top:1px solid var(--line);background:var(--soft);padding-block:1.5rem;font-size:.9375rem;color:var(--mut)}
+@media(max-width:26rem){.sw img{display:none}.sw button{padding:0 .6rem;font-size:.875rem}.mast img{width:5rem;height:5rem}h1{font-size:1.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<a class="skip" href="#results" data-t="skip"></a>
+<header><div class="w">
+<div class="bar"><div class="sw" id="sw" role="group"><button type="button" data-h="e"><img src="early-logo.png" alt="" width="28" height="28">Early Career Hub</button><button type="button" data-h="g"><img src="growth-logo.png" alt="" width="28" height="28">Growth Hub</button></div><button type="button" class="lang" id="lang"></button></div>
+<div class="mast"><img id="logo" alt="" width="96" height="96"><div><h1 data-t="title"></h1><p class="hubname" id="hubname" dir="ltr"></p></div></div>
+<p class="desc" id="desc"></p>
+<div class="follow"><a id="tg" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16"> <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09"/> </svg><span data-t="tg"></span></a><a id="li" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16"> <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/> </svg><span data-t="li"></span></a></div>
+</div></header>
+<div class="find" role="search"><div class="w"><input id="q" type="search"></div></div>
+<main class="w">
+<fieldset><legend data-t="when"></legend><div id="fw" style="display:contents"></div></fieldset>
+<label for="ft" data-t="kind"></label><select id="ft"></select>
+<div class="status"><p id="count" role="status"></p><button type="button" class="link" id="clear" data-t="clear"></button></div>
+<div id="results"></div><button type="button" class="more" id="more" data-t="more"></button>
+<details><summary data-t="arch"></summary><ul id="arch"></ul></details>
+</main>
+<footer><div class="w"><p data-t="foot"></p><p style="margin-top:.5rem"><span data-t="report"></span> <a href="mailto:sauditalenthubs@gmail.com"><bdi dir="ltr">sauditalenthubs@gmail.com</bdi></a></p></div></footer>
+<script src="data.js"></script><script src="logos.js"></script><script src="en.js"></script><script src="config.js"></script><script>
+
+const HUB={e:{name:'Saudi Early Career Hub',logo:'early-logo.png',tg:'https://t.me/+HDOIpjFcVp9lODJk',li:'https://www.linkedin.com/groups/40607263',
+ ar:'للطلاب وحديثي التخرج: تدريب تعاوني، برامج خريجين، منح ومسابقات.',en:'For students and fresh graduates: co-op training, graduate programs, scholarships and competitions.'},
+g:{name:'Saudi Growth Hub',logo:'growth-logo.png',tg:'https://t.me/Saudi_Growth_Hub',li:'https://www.linkedin.com/groups/40611597',
+ ar:'لكل المستويات المهنية: منح، برامج قيادية، زمالات، مؤتمرات وهاكاثونات.',en:'For all career levels: scholarships, leadership programs, fellowships, conferences and hackathons.'}};
+const L={ar:{dir:'rtl',btn:'English',title:'رادار الفرص',skip:'انتقل إلى الفرص',tg:'تابعنا في تيليجرام',li:'مجموعة لنكدإن',q:'ابحث باسم الفرصة أو الجهة',when:'تنتهي خلال',kind:'نوع الفرصة',clear:'مسح البحث والتصفية',more:'عرض المزيد',arch:'فرص أغلقت مؤخرًا',none:'ما فيه نتائج. امسح التصفية أو جرّب كلمة ثانية.',all:'الكل',count:n=>`عدد الفرص: ${n}`,
+ windows:{'':'الكل',7:'7 أيام',30:'30 يومًا'},groups:['تنتهي خلال 7 أيام','تنتهي خلال 30 يومًا','مواعيد لاحقة','بدون موعد محدد'],
+ types:{w:'تدريب وتوظيف',s:'منح ودراسة',f:'زمالات وقيادة',c:'مسابقات وجوائز'},months:'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' '),
+ foot:'مبادرة تطوعية لنشر الفرص. راجع الموعد والشروط في الرابط الرسمي قبل التقديم. «موعد غير رسمي» يعني أن التاريخ من مصدر غير رسمي.',report:'لاحظت خطأ أو عندك فرصة؟ راسلنا على',
+ closed:'أغلقت',nodate:'التقديم مفتوح',last:'آخر يوم اليوم',openw:'مفتوح',unofficial:'موعد غير رسمي',left:n=>n==1?'باقي يوم':n==2?'باقي يومين':n<=10?`باقي ${n} أيام`:`باقي ${n} يومًا`},
+en:{dir:'ltr',btn:'العربية',title:'Opportunity Radar',skip:'Skip to opportunities',tg:'Follow on Telegram',li:'LinkedIn group',q:'Search by opportunity or organizer',when:'Closing within',kind:'Type',clear:'Clear search and filters',more:'Show more',arch:'Recently closed',none:'No results. Clear the filters or try another word.',all:'All',count:n=>`Opportunities: ${n}`,
+ windows:{'':'All',7:'7 days',30:'30 days'},groups:['Closing within 7 days','Closing within 30 days','Later deadlines','No set deadline'],
+ types:{w:'Training & jobs',s:'Scholarships & study',f:'Fellowships & leadership',c:'Competitions & awards'},months:'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),
+ report:'Spotted a mistake or have an opportunity to share? Email us at',
+ foot:'A volunteer initiative sharing opportunities. Check the deadline and terms on the official link before applying. "Unofficial date" means the date comes from an unofficial source.',
+ closed:'Closed',nodate:'Applications open',last:'Last day today',openw:'Open',unofficial:'Unofficial date',left:n=>n==1?'1 day left':`${n} days left`}};
+const $=i=>document.getElementById(i);
+let hub=location.hash=='#growth'?'g':'e',lang='ar',type='',win='',lim=20;
+try{lang=localStorage.getItem('lang')=='en'?'en':'ar'}catch(e){}
+const today=Date.parse(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Riyadh'}).format(new Date()));
+DATA.forEach(x=>x.left=x.d?Math.round((Date.parse(x.d)-today)/864e5):9999);
+const tr=v=>lang=='en'&&EN[v]||v;
+const mine=()=>DATA.filter(x=>x.h==hub||x.h=='b');
+const group=x=>x.left<=7?0:x.left<=30?1:x.d?2:3;
+const row=x=>{const T=L[lang],D=x.d?new Date(x.d):null;
+const rem=x.left<0?T.closed:!x.d?T.nodate:x.left==0?T.last:T.left(x.left);
+return `<li class="${x.left>=0&&x.left<=7?'u':''}"><a href="${x.u}" target="_blank" rel="noopener"><div class="date">${D?`<b>${D.getUTCDate()}</b><span>${T.months[D.getUTCMonth()]}</span>`:`<span>${T.openw}</span>`}</div><div><h3><bdi>${tr(x.n)}</bdi></h3><p><bdi>${tr(x.o)}</bdi></p><div class="meta"><strong>${rem}</strong><span>${T.types[x.t]}</span>${x.f?`<span>${T.unofficial}</span>`:''}</div></div>${LOGOS.org[x.o]?`<img class="org" src="${LOGOS.img[LOGOS.org[x.o]]}" alt="" width="40" height="40" loading="lazy">`:''}</a></li>`};
+const chips=(list,cur)=>list.map(([k,v,n])=>`<button type="button" data-k="${k}" aria-pressed="${String(k)==cur}">${v}<b>${n}</b></button>`).join('');
+function draw(){const T=L[lang],q=$('q').value.trim().toLowerCase();
+const found=mine().filter(x=>x.left>=0&&[x.n,x.o,EN[x.n],EN[x.o]].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.left-b.left);
+const inWin=(x,w)=>!w||x.left<=+w,inType=(x,t)=>!t||x.t==t;
+$('fw').innerHTML=chips(Object.entries(T.windows).sort((a,b)=>(+a[0])-(+b[0])).map(([k,v])=>[k,v,found.filter(x=>inType(x,type)&&inWin(x,k)).length]),win);
+$('ft').innerHTML=[['',T.all],...Object.entries(T.types)].map(([k,v])=>`<option value="${k}">${v} (${found.filter(x=>inWin(x,win)&&inType(x,k)).length})</option>`).join('');$('ft').value=type;
+const r=found.filter(x=>inWin(x,win)&&inType(x,type));
+let out='',g=-1;r.slice(0,lim).forEach(x=>{const n=group(x);if(n!=g){out+=(g>=0?'</ul>':'')+`<h2 class="${n?'':'u'}">${T.groups[n]}</h2><ul>`;g=n}out+=row(x)});
+$('results').innerHTML=out?out+'</ul>':`<p>${T.none}</p>`;
+$('count').textContent=T.count(r.length);$('more').hidden=r.length<=lim;$('clear').hidden=!(q||type||win)}
+function render(){const T=L[lang],H=HUB[hub],d=document.documentElement;
+d.lang=lang;d.dir=T.dir;d.dataset.hub=hub;document.title=T.title+' | '+H.name;
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[e.dataset.t]);
+$('lang').textContent=T.btn;$('lang').lang=lang=='ar'?'en':'ar';$('q').placeholder=T.q;$('q').setAttribute('aria-label',T.q);
+[...$('sw').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.h==hub));
+$('logo').src=H.logo;$('logo').alt=H.name;$('hubname').textContent=H.name;$('desc').textContent=H[lang];$('tg').href=H.tg;$('li').href=H.li;
+$('arch').innerHTML=mine().filter(x=>x.left<0).sort((a,b)=>b.left-a.left).map(row).join('');draw()}
+const reset=()=>{type='';win='';lim=20;$('q').value=''};
+$('sw').onclick=e=>{const h=e.target.closest('button')?.dataset.h;if(!h)return;hub=h;reset();try{history.replaceState(null,'',h=='g'?'#growth':'#early')}catch(e){}render()};
+$('lang').onclick=()=>{lang=lang=='ar'?'en':'ar';try{localStorage.setItem('lang',lang)}catch(e){}render()};
+const pick=set=>e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);lim=20;const id=b.parentNode.id;draw();$(id).querySelector(`[data-k="${b.dataset.k}"]`).focus()};
+$('fw').onclick=pick(v=>win=v);$('ft').onchange=e=>{type=e.target.value;lim=20;draw()};
+$('q').oninput=()=>{lim=20;draw()};$('clear').onclick=()=>{reset();draw()};$('more').onclick=()=>{lim+=20;draw()};
+render();
+// Google Sheet: replaces the built-in data when SHEET_CSV is set
+const csvRows=t=>{const R=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}else if(ch=='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!='\r')c+=ch}if(c||r.length){r.push(c);R.push(r)}return R};
+const esc=v=>(v||'').trim().replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const isoDate=v=>{v=(v||'').trim();if(/^\d{4}-\d{2}-\d{2}$/.test(v))return v;const m=v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);return m?`${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`:''};
+const TYPE={'تدريب وتوظيف':'w','منح ودراسة':'s','زمالات وقيادة':'f','مسابقات وجوائز':'c'},HUBS={'Early Career Hub':'e','Growth Hub':'g','كلاهما':'b'};
+if(window.SHEET_CSV)fetch(SHEET_CSV,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
+const rows=csvRows(t).slice(1).map(c=>{const n=esc(c[1]),o=esc(c[2]),url=(c[5]||'').trim();if(c[7])EN[n]=esc(c[7]);if(c[8])EN[o]=esc(c[8]);
+return{d:isoDate(c[0]),n,o,t:TYPE[(c[3]||'').trim()],h:HUBS[(c[4]||'').trim()],u:/^https?:\/\//i.test(url)?esc(url):'',f:(c[6]||'').trim()?'~':''}}).filter(x=>x.n&&x.t&&x.h&&x.u);
+if(!rows.length)return;DATA.splice(0,DATA.length,...rows);DATA.forEach(x=>x.left=x.d?Math.round((Date.parse(x.d)-today)/864e5):9999);render()}).catch(()=>{});
+</script></body></html>
