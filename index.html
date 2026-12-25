@@ -142,7 +142,7 @@ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[e.dataset.t]);
 $('lang').textContent=T.btn;$('lang').lang=lang=='ar'?'en':'ar';$('q').placeholder=T.q;$('q').setAttribute('aria-label',T.q);
 [...$('sw').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.h==hub));
 $('logo').src=H.logo;$('logo').alt=H.name;$('hubname').textContent=H.name;$('tag').textContent=H['t'+lang];$('desc').textContent=H[lang];$('tg').href=H.tg;$('li').href=H.li;
-$('arch').innerHTML=mine().filter(x=>x.left<0).sort((a,b)=>b.left-a.left).map(row).join('');draw()}
+$('arch').innerHTML=mine().filter(x=>x.left<0).sort((a,b)=>b.left-a.left).map(row).join('');$('arch').parentNode.hidden=!$('arch').innerHTML;draw()}
 const reset=()=>{type='';sec='';win='';lim=20;$('q').value=''};
 $('sw').onclick=e=>{const h=e.target.closest('button')?.dataset.h;if(!h)return;hub=h;reset();try{history.replaceState(null,'',h=='g'?'#growth':'#early')}catch(e){}render()};
 $('lang').onclick=()=>{lang=lang=='ar'?'en':'ar';try{localStorage.setItem('lang',lang)}catch(e){}render()};
