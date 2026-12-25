@@ -4,22 +4,22 @@ window.DATA=`
 2026-12-24|التدريب التعاوني|وزارة النقل والخدمات اللوجستية|CO|e|https://surveys.mot.gov.sa/s/57BF26102AB544F9BE5181ED4CE4D776|~||السعودية|Transport & Logistics
 2026-12-24|جائزة الأمير فيصل بن بندر للتميز والإبداع|جائزة الأمير فيصل بن بندر|CH|b|https://english.ajel.sa/saudi-arabia/m6j6hcrr5|~|الرياض|السعودية|Multi-field
 2026-12-25|UTRIP 2027 برنامج التدريب البحثي|University of Tokyo|IN|e|https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/||طوكيو|اليابان|Science & Health
-2026-12-25|طفولة ثون Tofulathon|الجمعية السعودية للذكاء الاصطناعي|CH|g|https://aia.org.sa/members/tofulathon|||السعودية|Technology & Data
+2026-12-25|طفولة ثون Tofulathon|الجمعية السعودية للذكاء الاصطناعي|CH|g|https://aia.org.sa/members/tofulathon||عن بعد|السعودية|Technology & Data
 2026-12-27|Holberton Academy — الدفعة 9|أكاديمية طويق|DV|e|https://holberton.tuwaiq.edu.sa|~|الرياض|السعودية|Technology & Data
-2026-12-27|التدريب التعاوني 2027|Nahdi Medical Co.|CO|e|https://efan.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2746|~||السعودية|Science & Health
-2026-12-30|برنامج تطوير الخريجين GDP|مجموعة تداول السعودية|GC|e|https://careers.tadawulgroup.sa/jobs/details/66ef532502c3f5c33f3846fd|||السعودية|Finance & Investment
-2026-12-30|التدريب على رأس العمل للخريجين|الهيئة السعودية للمقيمين المعتمدين|GC|e|https://taqeem.gov.sa/jobs|~||السعودية|Finance & Investment
-2026-12-30|التدريب التعاوني 2027|Saudi Ground Services|CO|e|https://175102.jobs2web.com|~||السعودية|Transport & Logistics
-2026-12-30|نواة الغد — التدريب التعاوني|الهيئة العامة للغذاء والدواء|CO|e|https://career.sfda.gov.sa/|~||السعودية|Science & Health
-2026-12-31|التدريب التعاوني (الترم الصيفي)|مصرف الإنماء|CO|e|https://career.alinma.com/en/public/jobs|~||السعودية|Finance & Investment
-2026-12-31|برنامج مراقبي الحركة الجوية المنتهي بالتوظيف|SANS|AP|e|https://fa-esti-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2021|||السعودية|Transport & Logistics
-2026-12-31|Exel Gaming Accelerator — الدفعة 4|Merak Capital|IV|e|https://exelbymerak.acceleratorapp.co/apply/program/cohort-4-application-phase|~||السعودية|Technology & Data
-2026-12-31|التدريب التعاوني 2027|Catrion|CO|e|https://careers.catrion.com/en/saudi-arabia/jobs/internship-program-1100093064/|~||السعودية|Transport & Logistics
+2026-12-27|التدريب التعاوني 2027|Nahdi Medical Co.|CO|e|https://efan.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=coop|~|غير محدد|السعودية|Science & Health
+2026-12-30|برنامج تطوير الخريجين GDP|مجموعة تداول السعودية|GC|e|https://careers.tadawulgroup.sa/jobs/details/66ef532502c3f5c33f3846fd||الرياض|السعودية|Finance & Investment
+2026-12-30|التدريب على رأس العمل للخريجين|الهيئة السعودية للمقيمين المعتمدين|GC|e|https://taqeem.gov.sa/jobs|~|غير محدد|السعودية|Finance & Investment
+2026-12-30|التدريب التعاوني 2027|Saudi Ground Services|CO|e|https://175102.jobs2web.com|~|عدة مدن|السعودية|Transport & Logistics
+2026-12-30|نواة الغد — التدريب التعاوني|الهيئة العامة للغذاء والدواء|CO|e|https://career.sfda.gov.sa/|~|عدة مدن|السعودية|Science & Health
+2026-12-31|التدريب التعاوني (الترم الصيفي)|مصرف الإنماء|CO|e|https://career.alinma.com/en/public/jobs|~|الرياض|السعودية|Finance & Investment
+2026-12-31|برنامج مراقبي الحركة الجوية المنتهي بالتوظيف|SANS|AP|e|https://fa-esti-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2021||جدة|السعودية|Transport & Logistics
+2026-12-31|Exel Gaming Accelerator — الدفعة 4|Merak Capital|IV|e|https://exelbymerak.acceleratorapp.co/apply/program/cohort-4-application-phase|~|الرياض|السعودية|Technology & Data
+2026-12-31|التدريب التعاوني 2027|Catrion|CO|e|https://careers.catrion.com/en/saudi-arabia/jobs/internship-program-1100093064/|~|الرياض|السعودية|Transport & Logistics
 2026-12-31|Justice, Tech & Youth Innovation Challenge|UNITAR|CH|e|https://unitar.org/sustainable-development-goals/multilateral-diplomacy/justice-tech-youth-innovation-challenge||الدوحة|قطر|Law & Policy
 2026-12-31|جائزة المدينة المنورة للريادة والإبداع|مؤسسة جائزة المدينة|CH|e|https://innovate.madinahaward.org.sa|~|المدينة المنورة|السعودية|Business & Management
-2026-12-31|برنامج تمهير — 19 وظيفة|SAFE|GC|e|https://fa-esiu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs|~||السعودية|Multi-field
-2026-12-31|التدريب التعاوني 2027|Sukuk Capital|CO|e|https://www.linkedin.com/jobs/view/4501674650/|~||السعودية|Finance & Investment
-2026-12-31|دبلوم مشارك منتهي بالتوظيف — الدفعة 17|الأكاديمية السعودية اللوجستية|AP|e|https://sla.edu.sa|~||السعودية|Transport & Logistics
+2026-12-31|برنامج تمهير — 19 وظيفة|SAFE|GC|e|https://fa-esiu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs|~|الرياض|السعودية|Multi-field
+2026-12-31|التدريب التعاوني 2027|Sukuk Capital|CO|e|https://www.linkedin.com/jobs/view/4501674650/|~|الرياض|السعودية|Finance & Investment
+2026-12-31|دبلوم مشارك منتهي بالتوظيف — الدفعة 17|الأكاديمية السعودية اللوجستية|AP|e|https://sla.edu.sa|~|عدة مدن|السعودية|Transport & Logistics
 2026-12-31|ماجستير الترم الثاني — 33 برنامجًا|جامعة الأمير سطام|AR|e|https://add.psau.edu.sa/gstudy/Application/RegisterNIC|~|الخرج|السعودية|Multi-field
 2026-12-31|FAO Award for Innovation|FAO|CH|g|https://www.fao.org/fao-awards/innovation/apply-now/en||روما|إيطاليا|Energy & Environment
 2026-12-31|جائزة مكة للتميز — الدورة 18|إمارة منطقة مكة المكرمة|CH|g|https://award.makkah.gov.sa|~|مكة المكرمة|السعودية|Multi-field
@@ -27,15 +27,15 @@ window.DATA=`
 2026-12-31|EMLE ماجستير القانون والاقتصاد|EMLE consortium|AS|g|https://emle.org/application-2/||عدة مدن|أوروبا|Law & Policy
 2026-12-31|منحة NPGS للدكتوراه|Nanyang Technological University|AS|g|https://www.ntu.edu.sg/admissions/graduate/scholarships/npgs||سنغافورة|سنغافورة|Multi-field
 2027-01-03|قبول وزمالة KAUST (ماجستير ودكتوراه) خريف 2027|KAUST|AR|b|https://admissions.kaust.edu.sa||ثول|السعودية|Science & Health
-2027-01-03|معسكر اختبار البرمجيات والأتمتة|أكاديمية طويق|DV|e|https://tuwaiq.edu.sa/bootcamp/yB1XqojQ/view|~||السعودية|Technology & Data
+2027-01-03|معسكر اختبار البرمجيات والأتمتة|أكاديمية طويق|DV|e|https://tuwaiq.edu.sa/bootcamp/yB1XqojQ/view|~|الرياض|السعودية|Technology & Data
 2027-01-03|FASPE Fellowships 2027|FASPE|FE|g|https://www.faspe-ethics.org/how-to-apply/||غير محدد||Multi-field
 2027-01-03|جائزة الأميرة نورة للتميز النسائي|جامعة الأميرة نورة|CH|g|https://nourahprize.pnu.edu.sa|~|الرياض|السعودية|Multi-field
 2027-01-03|GroundwatCh Erasmus Mundus|IHE Delft|AS|g|https://www.groundwatermaster.eu/how-to-apply||عدة مدن|أوروبا|Energy & Environment
-2027-01-04|هاكاثون ابتكر (طلاب كلية الحوسبة بالجامعة)|الجامعة السعودية الإلكترونية|CH|e|https://seu.edu.sa/ar/colleges/computing-and-informatics-college/announcement/هاكاثون-ابتكر/|||السعودية|Technology & Data
+2027-01-04|هاكاثون ابتكر (طلاب كلية الحوسبة بالجامعة)|الجامعة السعودية الإلكترونية|CH|e|https://seu.edu.sa/ar/colleges/computing-and-informatics-college/announcement/هاكاثون-ابتكر/||عن بعد|السعودية|Technology & Data
 2027-01-04|Hello Tomorrow Global Challenge|Hello Tomorrow|CH|g|https://apply.hello-tomorrow.org/||غير محدد||Technology & Data
 2027-01-04|ILSPSD Erasmus Mundus|Leuphana University|AS|g|https://ilspsd.web.leuphana.de/||عدة مدن|أوروبا|Multi-field
 2027-01-04|MIT Climate & Energy Prize|MIT|CH|g|https://cep.mit.edu/||كامبريدج|الولايات المتحدة|Energy & Environment
-2027-01-05|AICD Global Hackathon — جولة السعودية|AI Community Days|CH|e|https://www.aicommunitydays.ai/hackathon/saudi-arabia|||السعودية|Technology & Data
+2027-01-05|AICD Global Hackathon — جولة السعودية|AI Community Days|CH|e|https://www.aicommunitydays.ai/hackathon/saudi-arabia||عن بعد|السعودية|Technology & Data
 2027-01-05|Loeb Fellowship|Harvard GSD|FE|g|https://loebfellowship.gsd.harvard.edu/apply-nominate/||كامبريدج|الولايات المتحدة|Engineering
 2027-01-05|Aalto Excellence Scholarship|Aalto University|AS|g|https://www.aalto.fi/en/study-at-aalto/apply-to-masters-programmes||إسبو|فنلندا|Multi-field
 2027-01-06|Gates Cambridge Scholarship|Gates Cambridge Trust|AR|b|https://www.gatescambridge.org/apply/timeline/||كامبريدج|المملكة المتحدة|Multi-field
@@ -52,14 +52,14 @@ window.DATA=`
 2027-01-08|Diana Award (بالترشيح)|The Diana Award|CH|g|https://diana-award.org.uk/award/nomination-centre/||غير محدد||Social Impact
 2027-01-08|برنامج الدكتوراه ISTA 2027|ISTA Austria|AS|g|https://phd.pages.ista.ac.at/apply/||كلوسترنويبورغ|النمسا|Science & Health
 2027-01-09|MIT Science Journalism Fellowship|MIT KSJ|FE|g|https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/||كامبريدج|الولايات المتحدة|Media, Arts & Culture
-2027-01-09|برنامج الشراكة البحثية|هيئة تقويم التعليم والتدريب|RG|g|https://etec.gov.sa/ar/centers/ofoq/research-collaboration|~||السعودية|Multi-field
+2027-01-09|برنامج الشراكة البحثية|هيئة تقويم التعليم والتدريب|RG|g|https://etec.gov.sa/ar/centers/ofoq/research-collaboration|~|غير محدد|السعودية|Multi-field
 2027-01-10|ASC27 Student Supercomputer Challenge|ASC Committee|CH|e|https://www.asc-events.net/StudentChallenge/index.html||غير محدد||Technology & Data
 2027-01-10|Erasmus Mundus Journalism|Aarhus University|AS|g|https://mundusjournalism.com/admissions/application-process||عدة مدن|أوروبا|Media, Arts & Culture
 2027-01-10|Heinz College Fellowship — Round 2|Carnegie Mellon University|AS|g|https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply||بيتسبرغ|الولايات المتحدة|Law & Policy
 2027-01-10|IIASA Young Scientists Summer Program|IIASA|FE|g|https://iiasa.ac.at/early-career/yssp-young-scientists-summer-program/application-information||لاكسنبورغ|النمسا|Energy & Environment
 2027-01-10|Aspire Leaders Program|Aspire Institute|LE|g|https://aspireleaders.org/||عن بعد||Multi-field
 2027-01-10|CloudFest Hackathon|CloudFest|CH|g|https://hackathon.cloudfest.com/attendee-info-registration/||روست|ألمانيا|Technology & Data
-2027-01-11|Global UGRAD 2027–2028|السفارة الأمريكية|AR|e|https://sa.usembassy.gov/ugrad/|||الولايات المتحدة|Multi-field
+2027-01-11|Global UGRAD 2027–2028|السفارة الأمريكية|AR|e|https://sa.usembassy.gov/ugrad/||عدة مدن|الولايات المتحدة|Multi-field
 2027-01-11|AILA International Fellowship|CSIS|FE|g|https://www.csis.org/executive-education/courses/aila-international-fellowship||واشنطن|الولايات المتحدة|Business & Management
 2027-01-11|Data Engineering & AI Erasmus Mundus|ULB|AS|g|https://deai.ulb.be/home/students/admission/||عدة مدن|أوروبا|Technology & Data
 2027-01-11|Imperial President's PhD Scholarships|Imperial College London|AS|g|https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php||لندن|المملكة المتحدة|Multi-field
@@ -69,13 +69,13 @@ window.DATA=`
 2027-01-12|Fisher Family Summer Fellows|Stanford CDDRL|FE|g|https://cddrl.fsi.stanford.edu/content/dhsfapply||ستانفورد|الولايات المتحدة|Law & Policy
 2027-01-12|Sony World Photography Awards|World Photography Organisation|CH|g|https://www.worldphoto.org/sony-world-photography-awards/series||لندن|المملكة المتحدة|Media, Arts & Culture
 2027-01-12|Cloud9 x JetBrains Hackathon|Cloud9 / JetBrains|CH|g|https://cloud9.devpost.com/||عن بعد||Technology & Data
-2027-01-13|برنامج النخبة لتطوير الخريجين|التأمينات الاجتماعية GOSI|GC|e|https://url.gosi.gov.sa/i91nydcq|~||السعودية|Finance & Investment
+2027-01-13|برنامج النخبة لتطوير الخريجين|التأمينات الاجتماعية GOSI|GC|e|https://url.gosi.gov.sa/i91nydcq|~|الرياض|السعودية|Finance & Investment
 2027-01-13|SPAR Spring 2027|Kairos|AR|e|https://sparai.org||عن بعد||Technology & Data
 2027-01-14|التدريب التعاوني (يفتح 27 ديسمبر)|أمانة العاصمة المقدسة|CO|e|https://hmm.gov.sa/esrvc/coop.php|~|مكة المكرمة|السعودية|Multi-field
 2027-01-14|GLOCAL Erasmus Mundus|University of Glasgow|AS|g|https://www.gla.ac.uk/postgraduate/erasmusmundus/glocal/feesandfunding/||عدة مدن|أوروبا|Business & Management
 2027-01-14|ماجستير ومنح 2027|Geneva Graduate Institute|AS|g|https://www.graduateinstitute.ch/admissions||جنيف|سويسرا|Law & Policy
 2027-01-14|IWM Digital Humanism Fellowship|IWM Vienna|FE|g|https://www.iwm.at/calls/digital-humanism-fellowship||فيينا|النمسا|Law & Policy
-2027-01-15|التدريب التعاوني 2027|SADAFCO|CO|e|https://careers.sadafco.com|~||السعودية|Business & Management
+2027-01-15|التدريب التعاوني 2027|SADAFCO|CO|e|https://careers.sadafco.com|~|غير محدد|السعودية|Business & Management
 2027-01-15|FGS Global Graduate Programme|FGS Global|GC|e|https://job-boards.greenhouse.io/fgsglobal/jobs/5303039007||غير محدد||Consulting
 2027-01-15|Hansen Leadership Institute|University of San Diego|LE|g|https://www.hansenleadershipinstitute.org||سان دييغو|الولايات المتحدة|Business & Management
 2027-01-15|Euroculture Erasmus Mundus|University of Groningen|AS|g|https://www.ff.upol.cz/en/euroculture/how-to-apply/||عدة مدن|أوروبا|Media, Arts & Culture
@@ -88,18 +88,18 @@ window.DATA=`
 2027-01-15|UNCCD Land Heroes|UNCCD|CH|g|https://www.unccd.int/news-stories/notifications/call-applications-become-next-unccd-land-hero|~|غير محدد||Energy & Environment
 2027-01-15|إعفاء رسوم ماجستير DTU|Technical University of Denmark|AS|g|https://www.dtu.dk/english/education/graduate/fees-and-funding/tuition_fee_waivers||كوبنهاغن|الدنمارك|Engineering
 2027-01-15|NYU Law Global Fellows|NYU School of Law|FE|g|https://www.law.nyu.edu/global/globalvisitorsprogram||نيويورك|الولايات المتحدة|Law & Policy
-2027-01-16|منح البحوث الثقافية|وزارة الثقافة|AR|e|https://www.moc.gov.sa/Modules/Pages/Initiative/Cultural-Research-Grants-Program-Second-Cycle|~||السعودية|Media, Arts & Culture
+2027-01-16|منح البحوث الثقافية|وزارة الثقافة|AR|e|https://www.moc.gov.sa/Modules/Pages/Initiative/Cultural-Research-Grants-Program-Second-Cycle|~|غير محدد|السعودية|Media, Arts & Culture
 2027-01-17|FII Rising Stars Program|FII Institute|LE|b|https://fii-institute.org/fii-rising-stars-program||ميامي|الولايات المتحدة|Finance & Investment
 2027-01-17|Herchel Smith Postdoctoral Fellowships|University of Cambridge|FE|g|https://www.herchelsmith.cam.ac.uk/postdoctoral-fellowships/how-apply||كامبريدج|المملكة المتحدة|Science & Health
 2027-01-18|Cosmo Hacks|Devpost|CH|g|https://cosmohacks.devpost.com/||عن بعد||Technology & Data
 2027-01-18|Bayer Scientific Fellowships|Bayer Foundation|FE|g|https://www.bayer-foundation.com/en/science/fellowships||غير محدد||Science & Health
 2027-01-19|Innovators Under 35|MIT Technology Review|CH|g|https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/||غير محدد||Technology & Data
 2027-01-20|Volvo Environment Prize (ترشيحات)|Volvo Environment Prize|CH|g|https://www.environment-prize.com/||غير محدد||Energy & Environment
-2027-01-21|منحة الحكومة اليابانية MEXT|السفارة اليابانية|AR|e|https://www.ksa.emb-japan.go.jp/itpr_ja/11_000001_00572.html|||اليابان|Multi-field
+2027-01-21|منحة الحكومة اليابانية MEXT|السفارة اليابانية|AR|e|https://www.ksa.emb-japan.go.jp/itpr_ja/11_000001_00572.html||عدة مدن|اليابان|Multi-field
 2027-01-21|CERN Summer Student Programme|CERN|DV|g|https://careers.cern/summer|~|جنيف|سويسرا|Science & Health
 2027-01-21|CERN openlab Summer Student|CERN openlab|DV|g|https://openlab.cern/cern-openlab-summer-student-programme||جنيف|سويسرا|Technology & Data
 2027-01-22|CLMCE Erasmus Mundus|University of Glasgow|AS|g|https://www.gla.ac.uk/postgraduate/erasmusmundus/clmce/howtoapply/||عدة مدن|أوروبا|Media, Arts & Culture
-2027-01-24|معسكر تطوير أنظمة الروبوتات (موعد البدء)|أكاديمية طويق|DV|e|https://tuwaiq.edu.sa/bootcamp/0K1xY8jQ/view|~||السعودية|Engineering
+2027-01-24|معسكر تطوير أنظمة الروبوتات (موعد البدء)|أكاديمية طويق|DV|e|https://tuwaiq.edu.sa/bootcamp/0K1xY8jQ/view|~|الرياض|السعودية|Engineering
 2027-01-25|Twilio Voice AI Hackathon|Twilio|CH|g|https://twilio.devpost.com/||عن بعد||Technology & Data
 2027-01-25|David & Duncan Clark Scholarship|LSE|AS|g|https://www.lse.ac.uk/school-of-public-policy/study/spp-financial-aid||لندن|المملكة المتحدة|Law & Policy
 2027-01-26|MIT Sloan Fellows MBA|MIT Sloan|LE|g|https://mitsloan.mit.edu/mit-sloan-fellows-mba/admissions/how-to-apply||كامبريدج|الولايات المتحدة|Business & Management
@@ -119,9 +119,9 @@ window.DATA=`
 2027-01-31|Cambridge Digital Minds Fellowship|University of Cambridge|FE|g|https://digitalminds.cam/fellowship/||كامبريدج|المملكة المتحدة|Technology & Data
 2027-01-31|JSPS–UNU Postdoctoral Fellowship|UNU-IAS|FE|g|https://unu.edu/ias/postdoctoral-fellowship-programme||طوكيو|اليابان|Energy & Environment
 2027-02-01|Global Ideas Competition|St. Gallen Symposium|CH|e|https://symposium.org/initiatives/global-ideas-competition/||سانت غالن|سويسرا|Business & Management
-2027-02-07|مستقبلك — التدريب التعاوني الاستشاري|Bain & Company|CO|e|https://www.bain.com/careers/work-with-us/internships-programs/coop/|||السعودية|Consulting
+2027-02-07|مستقبلك — التدريب التعاوني الاستشاري|Bain & Company|CO|e|https://www.bain.com/careers/work-with-us/internships-programs/coop/||الرياض|السعودية|Consulting
 2027-02-11|Heidelberg Laureate Forum|HLF Foundation|CE|g|https://application.heidelberg-laureate-forum.org||هايدلبرغ|ألمانيا|Technology & Data
-2027-02-15|جائزة المحتوى المحلي|هيئة المحتوى المحلي|CH|g|https://lcaward.lcgpa.gov.sa|~||السعودية|Business & Management
+2027-02-15|جائزة المحتوى المحلي|هيئة المحتوى المحلي|CH|g|https://lcaward.lcgpa.gov.sa|~|غير محدد|السعودية|Business & Management
 2027-02-28|Microsoft Imagine Cup 2027|Microsoft|CH|b|https://imaginecup.microsoft.com/||غير محدد||Technology & Data
 2027-03-01|جائزة الإعلام العربي|نادي دبي للصحافة|CH|g|https://dpc.org.ae/||دبي|الإمارات|Media, Arts & Culture
 2027-03-02|Cambridge EMBA Scholarship for Women|Cambridge Judge|AS|g|https://www.jbs.cam.ac.uk/scholarships-loans/cambridge-executive-mba-scholarship-for-women/||كامبريدج|المملكة المتحدة|Business & Management
@@ -129,10 +129,10 @@ window.DATA=`
 2027-03-17|GCSP Prize for Transformative Futures|GCSP Geneva|CH|g|https://www.gcsp.ch/events/apply-2027-gcsp-prize-transformative-futures-peace-and-security||جنيف|سويسرا|Law & Policy
 2027-03-31|ماجستير ودبلوم عالي — 13 برنامجًا|جامعة الملك سعود بن عبدالعزيز للعلوم الصحية|AR|e|https://ksau-hs.edu.sa/Arabic/graduate-programs/Pages/graduate-academic-programs.aspx|~|عدة مدن|السعودية|Science & Health
 2027-04-15|الدراسات العليا 1449هـ|جامعة الأميرة نورة|AR|e|https://admission-portal.pnu.edu.sa/auth||الرياض|السعودية|Multi-field
-2027-04-24|تحدي نحو الأثر|مؤسسة مسك|CH|b|https://hub.misk.org.sa/programs/community/challenge-for-change/|||السعودية|Social Impact
-2027-05-31|كأس العالم لريادة الأعمال|منشآت × GEN|CH|e|https://entrepreneurshipworldcup.com/apply-form/|||السعودية|Business & Management
+2027-04-24|تحدي نحو الأثر|مؤسسة مسك|CH|b|https://hub.misk.org.sa/programs/community/challenge-for-change/||غير محدد|السعودية|Social Impact
+2027-05-31|كأس العالم لريادة الأعمال|منشآت × GEN|CH|e|https://entrepreneurshipworldcup.com/apply-form/||الرياض|السعودية|Business & Management
 |برنامج VSRP البحثي (مفتوح طوال العام)|KAUST|IN|e|https://vsrp.kaust.edu.sa||ثول|السعودية|Science & Health
-|التدريب التعاوني — وزارة السياحة|وزارة السياحة × هدف|CO|e|https://www.hrdf.org.sa/products-and-services/programs/individuals/training/cooperative-training/apply/|~||السعودية|Multi-field
+|التدريب التعاوني — وزارة السياحة|وزارة السياحة × هدف|CO|e|https://www.hrdf.org.sa/products-and-services/programs/individuals/training/cooperative-training/apply/|~|غير محدد|السعودية|Multi-field
 |Power+ برنامج الخريجين|Hitachi Energy|GC|e|https://careers.hitachi.com/power-trainee/job/R0148128||عدة مدن|السعودية|Energy & Environment
 2026-12-23|التدريب التعاوني 2027|التأمينات الاجتماعية GOSI|CO|e|https://eservices.taqat.sa/eservices/|||السعودية|Finance & Investment
 2026-12-21|برنامج التدريب التعاوني NWC (أغلق 20)|شركة المياه الوطنية|CO|e|https://fa-esst-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5706|||السعودية|Energy & Environment
@@ -169,9 +169,9 @@ window.DATA=`
 2026-12-17|Mozilla Foundation Fellowships|Mozilla Foundation|FE|g|https://mzl.la/fellowshipsLOI||||Technology & Data
 2026-12-20|مسابقة مسبار للابتكارات والاختراعات|جمعية مسبار للذكاء الرقمي|CH|g|https://misbar.org.sa/aiic/|||السعودية|Technology & Data
 2026-12-16|ETH Summer Research Fellowship|ETH Zurich|FE|g|https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html||زيورخ|سويسرا|Technology & Data
-2026-12-28|برنامج تمهير|أسواق عبدالله العثيم|GC|e|https://tamheer.othaimmarkets.com/|~||السعودية|Business & Management
+2026-12-28|برنامج تمهير|أسواق عبدالله العثيم|GC|e|https://tamheer.othaimmarkets.com/|~|الرياض|السعودية|Business & Management
 2026-12-30|الإقامة الطبية في مستشفيات Charité بألمانيا|وزارة التعليم|AR|e|https://www.uap.sa/||برلين|ألمانيا|Science & Health
-2026-12-29|Media Lab — إعلام الطاقة|المنتدى السعودي للإعلام|DV|g|https://saudimf.sa/ar/media-lab|||السعودية|Media, Arts & Culture
+2026-12-29|Media Lab — إعلام الطاقة|المنتدى السعودي للإعلام|DV|g|https://saudimf.sa/ar/media-lab||غير محدد|السعودية|Media, Arts & Culture
 2027-01-11|Yenching Global Symposium 2027|جامعة بكين|CE|g|https://www.yenchingglobalsymposium.com/apply27|~|بكين|الصين|Multi-field
 2027-01-31|Merck Innovation Cup 2027|Merck|CH|g|https://www.emdgroup.com/en/research/open-innovation/innovation-cup/application.html||دارمشتات|ألمانيا|Science & Health
 2027-03-01|ITF Young Researcher Award 2027|المنتدى الدولي للنقل ITF|CH|g|https://summit.itf-oecd.org/content/young-researcher-award||لايبزيغ|ألمانيا|Transport & Logistics
