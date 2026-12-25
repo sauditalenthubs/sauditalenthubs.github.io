@@ -92,12 +92,12 @@ g:{name:'Saudi Growth Hub',logo:'growth-logo.png',tg:'https://t.me/Saudi_Growth_
  ar:'فرص محلية وعالمية مختارة تساعدك تتطور، وين ما كنت ومهما كانت مرحلتك المهنية أو قطاعك.',en:'Selected local and international opportunities to help you grow, wherever you are and whatever your career stage or sector.'}};
 const L={ar:{dir:'rtl',btn:'English',skip:'انتقل إلى الفرص',tg:'تابعنا في تيليجرام',li:'مجموعة لنكدإن',q:'ابحث باسم الفرصة أو الجهة',when:'تنتهي خلال',kind:'نوع الفرصة',clear:'مسح البحث والتصفية',more:'عرض المزيد',arch:'فرص أغلقت مؤخرًا',none:'ما فيه نتائج. امسح التصفية أو جرّب كلمة ثانية.',all:'الكل',count:n=>`عدد الفرص: ${n}`,num:n=>n==1?'فرصة واحدة':n==2?'فرصتان':n%100>=3&&n%100<=10?`${n} فرص`:`${n} فرصة`,
  windows:{'':'الكل',7:'7 أيام',30:'30 يومًا'},groups:['تنتهي خلال 7 أيام','تنتهي خلال 30 يومًا','تنتهي بعد أكثر من 30 يومًا','بدون موعد محدد'],
- types:{w:'تدريب وتوظيف',s:'منح ودراسة',f:'زمالات وقيادة',c:'مسابقات وجوائز'},months:'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' '),
+ types:{GC:'مسارات الخريجين وبداية المسيرة',CO:'برامج التدريب التعاوني',IN:'تدريب الطلاب',AP:'التلمذة والمسارات المهنية',DV:'البرامج التطويرية',AR:'الأكاديمية والبحث والمنح',CE:'المؤتمرات والفعاليات',CH:'المسابقات والهاكاثونات والجوائز',IV:'الابتكار وريادة الأعمال',VM:'التطوع والإرشاد والأثر الاجتماعي',PA:'العضويات المهنية',LE:'البرامج القيادية والتنفيذية',FE:'الزمالات',AS:'الأكاديمية والمنح',RG:'المشاريع والمنح البحثية'},months:'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' '),
  foot:'مبادرة تطوعية لنشر الفرص. راجع الموعد والشروط في الرابط الرسمي قبل التقديم. «موعد غير رسمي» يعني أن التاريخ من مصدر غير رسمي.',report:'لاحظت خطأ أو عندك فرصة؟ راسلنا على',
  closed:'أغلقت',nodate:'التقديم مفتوح',last:'آخر يوم اليوم',openw:'مفتوح',unofficial:'موعد غير رسمي',left:n=>n==1?'باقي يوم':n==2?'باقي يومين':n<=10?`باقي ${n} أيام`:`باقي ${n} يومًا`},
 en:{dir:'ltr',btn:'العربية',skip:'Skip to opportunities',tg:'Follow on Telegram',li:'LinkedIn group',q:'Search by opportunity or organizer',when:'Closing within',kind:'Type',clear:'Clear search and filters',more:'Show more',arch:'Recently closed',none:'No results. Clear the filters or try another word.',all:'All',count:n=>`Opportunities: ${n}`,num:n=>`${n} open`,
  windows:{'':'All',7:'7 days',30:'30 days'},groups:['Closing within 7 days','Closing within 30 days','Closing in more than 30 days','No set deadline'],
- types:{w:'Training & jobs',s:'Scholarships & study',f:'Fellowships & leadership',c:'Competitions & awards'},months:'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),
+ types:{GC:'Graduate & Career-Launch Tracks',CO:'Co-op Training Programs',IN:'Student Internships',AP:'Apprenticeships & Vocational Tracks',DV:'Development Programs',AR:'Academia, Research & Scholarships',CE:'Conferences & Events',CH:'Competitions, Hackathons & Awards',IV:'Innovation & Venture Tracks',VM:'Volunteering, Mentorship & Social Impact',PA:'Professional Affiliations',LE:'Leadership & Executive Programs',FE:'Fellowships',AS:'Academia & Scholarships',RG:'Research Projects & Grants'},months:'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),
  report:'Spotted a mistake or have an opportunity to share? Email us at',
  foot:'A volunteer initiative sharing opportunities. Check the deadline and terms on the official link before applying. "Unofficial date" means the date comes from an unofficial source.',
  closed:'Closed',nodate:'Applications open',last:'Last day today',openw:'Open',unofficial:'Unofficial date',left:n=>n==1?'1 day left':`${n} days left`}};
@@ -109,16 +109,19 @@ DATA.forEach(x=>x.left=x.d?Math.round((Date.parse(x.d)-today)/864e5):9999);
 const tr=v=>(lang=='en'&&EN[v]||v).replace(/\s+[—–]\s+(.+)$/,' ($1)');
 const mine=()=>DATA.filter(x=>x.h==hub||x.h=='b');
 const group=x=>x.left<=7?0:x.left<=30?1:x.d?2:3;
+// each hub has its own list; a category from the other hub's list falls back to the closest one
+const LISTS={e:['GC','CO','IN','AP','DV','AR','CE','CH','IV','VM','PA'],g:['LE','FE','DV','CE','AS','RG','CH','IV','PA','VM']};
+const catOf=x=>LISTS[hub].includes(x.t)?x.t:hub=='e'?(x.t=='AS'||x.t=='RG'?'AR':'DV'):(x.t=='AR'?'AS':'DV');
 const dirOf=v=>/[\u0600-\u06FF]/.test(v)?'rtl':'ltr';
 const row=x=>{const T=L[lang],D=x.d?new Date(x.d):null;
 const rem=x.left<0?T.closed:!x.d?T.nodate:x.left==0?T.last:T.left(x.left);
-return `<li class="${x.left>=0&&x.left<=7?'u':''}"><a href="${x.u}" target="_blank" rel="noopener"><div class="date">${D?`<b>${D.getUTCDate()}</b><span>${T.months[D.getUTCMonth()]}</span>`:`<span>${T.openw}</span>`}</div><div><h3><bdi dir="${dirOf(tr(x.n))}">${tr(x.n)}</bdi></h3><p><bdi dir="${dirOf(tr(x.o))}">${tr(x.o)}</bdi></p><div class="meta"><strong>${rem}</strong><span>${T.types[x.t]}</span>${x.f?`<span>${T.unofficial}</span>`:''}</div></div>${LOGOS.org[x.o]?`<img class="org" src="${LOGOS.img[LOGOS.org[x.o]]}" alt="" width="40" height="40" loading="lazy">`:''}</a></li>`};
+return `<li class="${x.left>=0&&x.left<=7?'u':''}"><a href="${x.u}" target="_blank" rel="noopener"><div class="date">${D?`<b>${D.getUTCDate()}</b><span>${T.months[D.getUTCMonth()]}</span>`:`<span>${T.openw}</span>`}</div><div><h3><bdi dir="${dirOf(tr(x.n))}">${tr(x.n)}</bdi></h3><p><bdi dir="${dirOf(tr(x.o))}">${tr(x.o)}</bdi></p><div class="meta"><strong>${rem}</strong><span>${T.types[catOf(x)]}</span>${x.f?`<span>${T.unofficial}</span>`:''}</div></div>${LOGOS.org[x.o]?`<img class="org" src="${LOGOS.img[LOGOS.org[x.o]]}" alt="" width="40" height="40" loading="lazy">`:''}</a></li>`};
 const chips=(list,cur)=>list.map(([k,v,n])=>`<button type="button" data-k="${k}" aria-pressed="${String(k)==cur}">${v}<b>${L[lang].num(n)}</b></button>`).join('');
 function draw(){const T=L[lang],q=$('q').value.trim().toLowerCase();
 const found=mine().filter(x=>x.left>=0&&[x.n,x.o,EN[x.n],EN[x.o]].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.left-b.left);
-const inWin=(x,w)=>!w||x.left<=+w,inType=(x,t)=>!t||x.t==t;
+const inWin=(x,w)=>!w||x.left<=+w,inType=(x,t)=>!t||catOf(x)==t;
 $('fw').innerHTML=chips(Object.entries(T.windows).sort((a,b)=>(+a[0])-(+b[0])).map(([k,v])=>[k,v,found.filter(x=>inType(x,type)&&inWin(x,k)).length]),win);
-$('ft').innerHTML=[['',T.all],...Object.entries(T.types)].map(([k,v])=>`<option value="${k}">${v}${k?` (${found.filter(x=>inWin(x,win)&&inType(x,k)).length})`:''}</option>`).join('');$('ft').value=type;
+$('ft').innerHTML=[['',T.all],...LISTS[hub].map(k=>[k,T.types[k]])].map(([k,v])=>`<option value="${k}">${v}${k?` (${found.filter(x=>inWin(x,win)&&inType(x,k)).length})`:''}</option>`).join('');$('ft').value=type;
 const r=found.filter(x=>inWin(x,win)&&inType(x,type));
 let out='',g=-1;r.slice(0,lim).forEach(x=>{const n=group(x);if(n!=g){out+=(g>=0?'</ul>':'')+`<h2 class="${n?'':'u'}">${T.groups[n]}</h2><ul>`;g=n}out+=row(x)});
 $('results').innerHTML=out?out+'</ul>':`<p>${T.none}</p>`;
@@ -141,9 +144,9 @@ render();
 const csvRows=t=>{const R=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}else if(ch=='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!='\r')c+=ch}if(c||r.length){r.push(c);R.push(r)}return R};
 const esc=v=>(v||'').trim().replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const isoDate=v=>{v=(v||'').trim();if(/^\d{4}-\d{2}-\d{2}$/.test(v))return v;const m=v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);return m?`${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`:''};
-const TYPE={'تدريب وتوظيف':'w','منح ودراسة':'s','زمالات وقيادة':'f','مسابقات وجوائز':'c'},HUBS={'Early Career Hub':'e','Growth Hub':'g','كلاهما':'b'};
+const TYPE={"graduate & career-launch tracks": "GC", "co-op training programs": "CO", "student internships": "IN", "apprenticeships & vocational tracks": "AP", "development programs": "DV", "academia, research & scholarships": "AR", "conferences & events": "CE", "competitions, hackathons & awards": "CH", "innovation & venture tracks": "IV", "volunteering, mentorship & social impact": "VM", "professional affiliations": "PA", "leadership & executive programs": "LE", "fellowships": "FE", "academia & scholarships": "AS", "research projects & grants": "RG", "تدريب وتوظيف": "CO", "منح ودراسة": "AR", "زمالات وقيادة": "FE", "مسابقات وجوائز": "CH"},HUBS={'Early Career Hub':'e','Growth Hub':'g','كلاهما':'b'};
 if(window.SHEET_CSV)fetch(SHEET_CSV,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
 const rows=csvRows(t).slice(1).map(c=>{const n=esc(c[1]),o=esc(c[2]),url=(c[5]||'').trim();if(c[7])EN[n]=esc(c[7]);if(c[8])EN[o]=esc(c[8]);
-return{d:isoDate(c[0]),n,o,t:TYPE[(c[3]||'').trim()],h:HUBS[(c[4]||'').trim()],u:/^https?:\/\//i.test(url)?esc(url):'',f:(c[6]||'').trim()?'~':''}}).filter(x=>x.n&&x.t&&x.h&&x.u);
+return{d:isoDate(c[0]),n,o,t:TYPE[(c[3]||'').trim().toLowerCase()],h:HUBS[(c[4]||'').trim()],u:/^https?:\/\//i.test(url)?esc(url):'',f:(c[6]||'').trim()?'~':''}}).filter(x=>x.n&&x.t&&x.h&&x.u);
 if(!rows.length)return;DATA.splice(0,DATA.length,...rows);DATA.forEach(x=>x.left=x.d?Math.round((Date.parse(x.d)-today)/864e5):9999);render()}).catch(()=>{});
 </script></body></html>
