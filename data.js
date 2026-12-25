@@ -170,7 +170,7 @@ window.DATA=`
 2026-12-20|مسابقة مسبار للابتكارات والاختراعات|جمعية مسبار للذكاء الرقمي|CH|g|https://misbar.org.sa/aiic/|
 2026-12-16|ETH Summer Research Fellowship|ETH Zurich|FE|g|https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html|
 2026-12-28|برنامج تمهير|أسواق عبدالله العثيم|GC|e|https://tamheer.othaimmarkets.com/|~
-2026-12-30|الإقامة الطبية في مستشفيات Charité بألمانيا|وزارة التعليم|AR|e|https://www.uap.sa/|~
+2026-12-30|الإقامة الطبية في مستشفيات Charité بألمانيا|وزارة التعليم|AR|e|https://www.uap.sa/|
 2026-12-29|Media Lab — إعلام الطاقة|المنتدى السعودي للإعلام|DV|g|https://saudimf.sa/ar/media-lab|
 2027-01-11|Yenching Global Symposium 2027|جامعة بكين|CE|g|https://www.yenchingglobalsymposium.com/apply27|~
 2027-01-31|Merck Innovation Cup 2027|Merck|CH|g|https://www.emdgroup.com/en/research/open-innovation/innovation-cup/application.html|
