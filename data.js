@@ -175,4 +175,15 @@ window.DATA=`
 2027-01-11|Yenching Global Symposium 2027|جامعة بكين|CE|g|https://www.yenchingglobalsymposium.com/apply27|~|بكين|الصين|Multi-field
 2027-01-31|Merck Innovation Cup 2027|Merck|CH|g|https://www.emdgroup.com/en/research/open-innovation/innovation-cup/application.html||دارمشتات|ألمانيا|Science & Health
 2027-03-01|ITF Young Researcher Award 2027|المنتدى الدولي للنقل ITF|CH|g|https://summit.itf-oecd.org/content/young-researcher-award||لايبزيغ|ألمانيا|Transport & Logistics
+2027-01-08|Spring Vacation Scheme 2027 — تدريب قانوني قصير|White & Case|IN|e|https://whitecase.grad.allhires.com/app/||عدة مدن|السعودية والإمارات|Law & Policy
+2027-01-15|منحة Amsterdam Merit للماجستير — كلية العلوم|جامعة أمستردام|AS|g|https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science||أمستردام|هولندا|Science & Health
+2027-01-25|Learn AR with SPECS — الجولة 3|Devpost|CH|g|https://learn-specs.devpost.com/||عن بعد||Technology & Data
+2027-01-29|LawAI Summer Fellowship 2027 — Legal Frontiers|Institute for Law & AI|FE|b|https://law-ai.org/srf-lf/||عن بعد||Law & Policy
+2027-01-31|منح الدورات الصيفية للقانون الدولي 2027|أكاديمية لاهاي للقانون الدولي|AS|g|https://www.hagueacademy.nl/programmes/the-summer-courses/before-the-courses/||لاهاي|هولندا|Law & Policy
+2027-02-02|الدراسات العليا 1449 (التنفيذي يقفل 29 ديسمبر)|جامعة الملك سعود|AR|e|https://dgs.ksu.edu.sa|~|الرياض|السعودية|Multi-field
+2027-02-11|DeveloperWeek 2027 Hackathon (من 25 يناير)|DeveloperWeek|CH|g|https://developerweek-2027-hackathon.devpost.com/|~|عن بعد||Technology & Data
+2027-03-15|برنامج الأجندة البحثية — الدفعة 5|هيئة السوق المالية|RG|g|https://cma.gov.sa/en/ResearchAndReports/Pages/Researchagenda.aspx||غير محدد|السعودية|Finance & Investment
+|دبلومات سياحة وضيافة منتهية بالتوظيف|المعهد العالي للسياحة والضيافة HTMi|AP|e|https://htmisa.com/ar/hrdf/||عدة مدن|السعودية|Business & Management
+|Visiting Associate 2027 — تدريب تعاوني|BCG|CO|e|https://careers.bcg.com/global/en/locations/saudi-arabia/visiting-associate||الرياض|السعودية|Consulting
+|NL Scholarship — منحة 5,000 يورو (الموعد حسب الجامعة)|Study in NL|AS|g|https://studyinnl.org/finances/nl-scholarship||عدة مدن|هولندا|Multi-field
 `.trim().split('\n').map(l=>{const [d,n,o,t,h,u,f,ci,co,s]=l.split('|');return{d,n,o,t,h,u,f,ci,co,s}});
