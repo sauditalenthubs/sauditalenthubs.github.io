@@ -61,7 +61,7 @@ window.DATA=`
 2027-01-10|CloudFest Hackathon|CloudFest|CH|g|https://hackathon.cloudfest.com/attendee-info-registration/||روست|ألمانيا|Technology & Data
 2027-01-11|Global UGRAD 2027–2028|السفارة الأمريكية|AR|e|https://sa.usembassy.gov/ugrad/||عدة مدن|الولايات المتحدة|Multi-field
 2027-01-11|AILA International Fellowship|CSIS|FE|g|https://www.csis.org/executive-education/courses/aila-international-fellowship||واشنطن|الولايات المتحدة|Business & Management
-2027-01-11|Data Engineering & AI Erasmus Mundus|ULB|AS|g|https://deai.ulb.be/home/students/admission/||عدة مدن|أوروبا|Technology & Data
+2027-01-18|Data Engineering & AI Erasmus Mundus|ULB|AS|g|https://deai.ulb.be/home/students/admission/||عدة مدن|أوروبا|Technology & Data
 2027-01-11|Imperial President's PhD Scholarships|Imperial College London|AS|g|https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php||لندن|المملكة المتحدة|Multi-field
 2027-01-11|Open Agentic Web Challenge|World Wide Agentic Web|CH|g|https://cognizant-agenticweb.devpost.com/||عن بعد||Technology & Data
 2027-01-11|Atlantic Fellows AFSEE|LSE|FE|g|https://afsee.atlanticfellows.lse.ac.uk/en-gb/apply||لندن|المملكة المتحدة|Social Impact
@@ -133,7 +133,7 @@ window.DATA=`
 2027-05-31|كأس العالم لريادة الأعمال|منشآت × GEN|CH|e|https://entrepreneurshipworldcup.com/apply-form/||الرياض|السعودية|Business & Management
 |برنامج VSRP البحثي (مفتوح طوال العام)|KAUST|IN|e|https://vsrp.kaust.edu.sa||ثول|السعودية|Science & Health
 |التدريب التعاوني — وزارة السياحة|وزارة السياحة × هدف|CO|e|https://www.hrdf.org.sa/products-and-services/programs/individuals/training/cooperative-training/apply/|~|غير محدد|السعودية|Multi-field
-|Power+ برنامج الخريجين|Hitachi Energy|GC|e|https://careers.hitachi.com/power-trainee/job/R0148128||عدة مدن|السعودية|Energy & Environment
+2026-12-24|Power+ برنامج الخريجين|Hitachi Energy|GC|e|https://careers.hitachi.com/power-trainee/job/R0148128|~|عدة مدن|السعودية|Energy & Environment
 2026-12-23|التدريب التعاوني 2027|التأمينات الاجتماعية GOSI|CO|e|https://eservices.taqat.sa/eservices/|||السعودية|Finance & Investment
 2026-12-21|برنامج التدريب التعاوني NWC (أغلق 20)|شركة المياه الوطنية|CO|e|https://fa-esst-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5706|||السعودية|Energy & Environment
 2026-12-22|Codegeist 2026|Atlassian|CH|g|https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506||عن بعد||Technology & Data
@@ -186,4 +186,4 @@ window.DATA=`
 |دبلومات سياحة وضيافة منتهية بالتوظيف|المعهد العالي للسياحة والضيافة HTMi|AP|e|https://htmisa.com/ar/hrdf/||عدة مدن|السعودية|Business & Management
 |Visiting Associate 2027 — تدريب تعاوني|BCG|CO|e|https://careers.bcg.com/global/en/locations/saudi-arabia/visiting-associate||الرياض|السعودية|Consulting
 |NL Scholarship — منحة 5,000 يورو (الموعد حسب الجامعة)|Study in NL|AS|g|https://studyinnl.org/finances/nl-scholarship||عدة مدن|هولندا|Multi-field
-`.trim().split('\n').map(l=>{const [d,n,o,t,h,u,f,ci,co,s]=l.split('|');return{d,n,o,t,h,u,f,ci,co,s}});
+`.trim().split('\n').map(l=>{const [d,n,o,t,h,u,f,ci,co,s]=l.split('|');return{d,n,o,t,h,u,f,ci,co,s}}).map((T=>x=>{const v=T[[...x.d+'|'+x.n+'|'+x.u].reduce((a,c)=>(a*31+c.codePointAt(0))>>>0,0).toString(36)];if(v)x.tm=v;return x})({'1i4x5ct':'2026-12-25 11:00','yopqfi':'2026-12-31 23:59','1v5yvb6':'2027-01-01 00:59','1rocsea':'2027-01-04 07:59','1dtu7sp':'2027-01-04 01:59','1c58jpx':'2027-01-04 23:59','niick5':'2027-01-05 01:59','a6d8d6':'2027-01-06 07:59','tq62uz':'2027-01-06 00:59','d3eqk8':'2027-01-07 02:59','5ap5mu':'2027-01-07 13:00','8ivqeb':'2027-01-08 01:59','f94x1e':'2027-01-08 17:00','9m60f8':'2027-01-10 07:59','1tf6dzr':'2027-01-10 15:00','16ly4qm':'2027-01-11 01:00','akg132':'2027-01-18 14:00','yns4nx':'2027-01-12 02:59','njqnfp':'2027-01-11 19:00','1mpix0o':'2027-01-11 20:00','13x24d8':'2027-01-13 10:59','1y822zh':'2027-01-12 19:00','8k58g4':'2027-01-12 22:00','aya2u3':'2027-01-14 14:59','1u14i5a':'2027-01-15 01:59','w4lnar':'2027-01-15 00:59','x9b0ir':'2027-01-16 02:59','vcui62':'2027-01-16 10:55','s1utgm':'2027-01-15 19:00','13nryzy':'2027-01-15 20:00','1ocwxdt':'2027-01-16 01:59','xafutl':'2027-01-19 01:00','16slgh':'2027-01-20 07:59','g1k851':'2027-01-22 16:00','afg91g':'2027-01-26 04:00','qzgs47':'2027-01-26 23:00','1ub6l7c':'2027-01-31 23:59','tvaser':'2027-02-01 01:59','fy2hcl':'2027-01-31 17:59','1lgio97':'2027-02-02 14:59','5bdsbo':'2027-03-18 01:59','1vxlebr':'2027-03-02 01:59','9q8o0e':'2027-01-26 01:00','tjgpm1':'2027-01-30 07:59'}));
