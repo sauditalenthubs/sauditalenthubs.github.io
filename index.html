@@ -86,10 +86,10 @@ footer{margin-top:3rem;border-top:1px solid var(--line);background:var(--soft);p
 
 const HUB={e:{name:'Saudi Early Career Hub',logo:'early-logo.png',tg:'https://t.me/+HDOIpjFcVp9lODJk',li:'https://www.linkedin.com/groups/40607263',
  tar:'فرصتك الجاية تبدأ من هنا',ten:'Your next opportunity starts here',
- ar:'طالب بكالوريوس أو دراسات عليا؟ خريج جديد؟ أو في بداية مشوارك المهني؟ هنا وجهتك لاكتشاف فرص ومسارات مختارة لبدايات المشوار المهني، تطلق مسيرتك.',en:'Undergraduate or postgraduate student? Fresh graduate? Junior professional? This is your go-to space to discover curated early-career opportunities and tracks designed to launch your career.'},
+ ar:'لطلاب البكالوريوس والدراسات العليا والخريجين الجدد واللي توّهم بادين مشوارهم المهني. تلقى هنا فرص وبرامج مختارة تبدأ فيها مسيرتك.',en:'For undergraduate and postgraduate students, fresh graduates and junior professionals. Find selected opportunities and programs to start your career.'},
 g:{name:'Saudi Growth Hub',logo:'growth-logo.png',tg:'https://t.me/Saudi_Growth_Hub',li:'https://www.linkedin.com/groups/40611597',
  tar:'خطوتك الجاية في مسارك المهني',ten:'The next step in your career',
- ar:'وجهتك لفرص محلية وعالمية مختارة بعناية، من كل مكان وقطاع ولكل مرحلة مهنية، عشان تسرّع نموّك.',en:'Your go-to space for select local and international opportunities—across every location, career stage, and sector—to accelerate your growth.'}};
+ ar:'فرص محلية وعالمية مختارة تساعدك تتطور، وين ما كنت ومهما كانت مرحلتك المهنية أو قطاعك.',en:'Selected local and international opportunities to help you grow, wherever you are and whatever your career stage or sector.'}};
 const L={ar:{dir:'rtl',btn:'English',skip:'انتقل إلى الفرص',tg:'تابعنا في تيليجرام',li:'مجموعة لنكدإن',q:'ابحث باسم الفرصة أو الجهة',when:'تنتهي خلال',kind:'نوع الفرصة',clear:'مسح البحث والتصفية',more:'عرض المزيد',arch:'فرص أغلقت مؤخرًا',none:'ما فيه نتائج. امسح التصفية أو جرّب كلمة ثانية.',all:'الكل',count:n=>`عدد الفرص: ${n}`,num:n=>n==1?'فرصة واحدة':n==2?'فرصتان':n%100>=3&&n%100<=10?`${n} فرص`:`${n} فرصة`,
  windows:{'':'الكل',7:'7 أيام',30:'30 يومًا'},groups:['تنتهي خلال 7 أيام','تنتهي خلال 30 يومًا','تنتهي بعد أكثر من 30 يومًا','بدون موعد محدد'],
  types:{w:'تدريب وتوظيف',s:'منح ودراسة',f:'زمالات وقيادة',c:'مسابقات وجوائز'},months:'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' '),
@@ -106,7 +106,7 @@ let hub=location.hash=='#growth'?'g':'e',lang='ar',type='',win='',lim=20;
 try{lang=localStorage.getItem('lang')=='en'?'en':'ar'}catch(e){}
 const today=Date.parse(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Riyadh'}).format(new Date()));
 DATA.forEach(x=>x.left=x.d?Math.round((Date.parse(x.d)-today)/864e5):9999);
-const tr=v=>lang=='en'&&EN[v]||v;
+const tr=v=>(lang=='en'&&EN[v]||v).replace(/\s+[—–]\s+(.+)$/,' ($1)');
 const mine=()=>DATA.filter(x=>x.h==hub||x.h=='b');
 const group=x=>x.left<=7?0:x.left<=30?1:x.d?2:3;
 const dirOf=v=>/[\u0600-\u06FF]/.test(v)?'rtl':'ltr';
