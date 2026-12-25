@@ -11,7 +11,7 @@ window.DATA=`
 2026-12-30|التدريب على رأس العمل للخريجين|الهيئة السعودية للمقيمين المعتمدين|GC|e|https://taqeem.gov.sa/jobs|~
 2026-12-30|التدريب التعاوني 2027|Saudi Ground Services|CO|e|https://175102.jobs2web.com|~
 2026-12-30|نواة الغد — التدريب التعاوني|الهيئة العامة للغذاء والدواء|CO|e|https://career.sfda.gov.sa/|~
-2026-12-31|التدريب التعاوني (الترم الصيفي)|مصرف الإنماء|CO|e|https://tm.com.sa/19528|~
+2026-12-31|التدريب التعاوني (الترم الصيفي)|مصرف الإنماء|CO|e|https://career.alinma.com/en/public/jobs|~
 2026-12-31|برنامج مراقبي الحركة الجوية المنتهي بالتوظيف|SANS|AP|e|https://fa-esti-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2021|
 2026-12-31|Exel Gaming Accelerator — الدفعة 4|Merak Capital|IV|e|https://exelbymerak.acceleratorapp.co/apply/program/cohort-4-application-phase|~
 2026-12-31|التدريب التعاوني 2027|Catrion|CO|e|https://careers.catrion.com/en/saudi-arabia/jobs/internship-program-1100093064/|~
@@ -22,7 +22,7 @@ window.DATA=`
 2026-12-31|دبلوم مشارك منتهي بالتوظيف — الدفعة 17|الأكاديمية السعودية اللوجستية|AP|e|https://sla.edu.sa|~
 2026-12-31|ماجستير الترم الثاني — 33 برنامجًا|جامعة الأمير سطام|AR|e|https://add.psau.edu.sa/gstudy/Application/RegisterNIC|~
 2026-12-31|FAO Award for Innovation|FAO|CH|g|https://www.fao.org/fao-awards/innovation/apply-now/en|
-2026-12-31|جائزة مكة للتميز — الدورة 18|إمارة منطقة مكة المكرمة|CH|g|https://www.akhbaar24.com/محليات/تمديد-التقديم-لجائزة-مكة-للتميز-حتى-نهاية-ديسمبر-777461|~
+2026-12-31|جائزة مكة للتميز — الدورة 18|إمارة منطقة مكة المكرمة|CH|g|https://award.makkah.gov.sa|~
 2026-12-31|تسجيل الاهتمام بمعارض 2027|معهد مسك للفنون|CE|g|https://miskartinstitute.org/en/exhibitions/register-your-interest-in-our-exhibitions|
 2026-12-31|EMLE ماجستير القانون والاقتصاد|EMLE consortium|AS|g|https://emle.org/application-2/|
 2026-12-31|منحة NPGS للدكتوراه|Nanyang Technological University|AS|g|https://www.ntu.edu.sg/admissions/graduate/scholarships/npgs|
@@ -48,7 +48,7 @@ window.DATA=`
 2027-01-07|Learning Planet Youth Design Challenge|Learning Planet Institute|CH|g|https://www.learningplanetinstitute.org/en/programs/learning-planet-youth-design-challenge|
 2027-01-07|IMSISS Erasmus Mundus|University of Glasgow|AS|g|https://www.securityintelligence-erasmusmundus.eu/|
 2027-01-08|برنامج المتدرب القانوني — الرياض|White & Case|IN|e|https://whitecase.grad.allhires.com/app/|
-2027-01-08|Global Governance Leadership Lab|Robertson Foundation|LE|g|https://culturalvistas.jotform.com/262730593166865|~
+2027-01-08|Global Governance Leadership Lab|Robertson Foundation|LE|g|https://culturalvistas.org/our-programs/internships-fellowships/robertson-foundation-global-governance-leadership-lab|
 2027-01-08|Diana Award (بالترشيح)|The Diana Award|CH|g|https://diana-award.org.uk/award/nomination-centre/|
 2027-01-08|برنامج الدكتوراه ISTA 2027|ISTA Austria|AS|g|https://phd.pages.ista.ac.at/apply/|
 2027-01-09|MIT Science Journalism Fellowship|MIT KSJ|FE|g|https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/|
@@ -171,7 +171,7 @@ window.DATA=`
 2026-12-16|ETH Summer Research Fellowship|ETH Zurich|FE|g|https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html|
 2026-12-28|برنامج تمهير|أسواق عبدالله العثيم|GC|e|https://tamheer.othaimmarkets.com/|~
 2026-12-30|الإقامة الطبية في مستشفيات Charité بألمانيا|وزارة التعليم|AR|e|https://www.uap.sa/|~
-2026-12-29|Media Lab — إعلام الطاقة|المنتدى السعودي للإعلام|DV|g|https://al-madina.com/article/1018178|~
+2026-12-29|Media Lab — إعلام الطاقة|المنتدى السعودي للإعلام|DV|g|https://saudimf.sa/ar/media-lab|
 2027-01-11|Yenching Global Symposium 2027|جامعة بكين|CE|g|https://www.yenchingglobalsymposium.com/apply27|~
 2027-01-31|Merck Innovation Cup 2027|Merck|CH|g|https://www.emdgroup.com/en/research/open-innovation/innovation-cup/application.html|
 2027-03-01|ITF Young Researcher Award 2027|المنتدى الدولي للنقل ITF|CH|g|https://summit.itf-oecd.org/content/young-researcher-award|
